@@ -3826,5 +3826,17 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgDF1x5tEyR",
+  "url": "https://www.instagram.com/reel/DgDF1x5tEyR/",
+  "creator": "@3dthekedaar",
+  "thumb": "images/videos/DgDF1x5tEyR.jpg",
+  "titel_sv": "Svalor som flyger ut ur en spegel – väggillusion",
+  "handlar_om": "En 3D-printad väggdekoration där små svalor ser ut att flyga ut ur en spegel och skapar en visuell illusion. Designen är gjord av @k3ddprints och printad av @3dthekedaar.",
+  "forslag": "Printa svalorna i Elegoo PLA svart mot en spegelyta i PLA Silk silvergrå (eller en riktig spegelplatta) på Centauri Carbon 2. Testa först 2–3 svalor i liten skala för att se hur illusionen funkar på väggen.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
