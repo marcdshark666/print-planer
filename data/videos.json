@@ -3838,5 +3838,17 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgA7xYcyPrU",
+  "url": "https://www.instagram.com/reel/DgA7xYcyPrU/",
+  "creator": "@katelynn_yunxiu",
+  "thumb": "images/videos/DgA7xYcyPrU.jpg",
+  "titel_sv": "Snövita leopardfodral till Nothing-hörlurar",
+  "handlar_om": "Katelynn_yunxiu har designat ett par snövita leopardmönstrade fodral till Nothing Headphones. Designen är ett bidrag till Nothing-hörlurstävlingen på MakerWorld och visar hur vardagsteknik kan bli bärbar konst.",
+  "forslag": "Printa ett eget hörlursskal/skydd i Elegoo PLA vit som bas och lägg leopardfläckarna i PLA Basic svart via 4-färgssystemet (färgbyte per lager eller målade ytor i ElegooSlicer). Testa TPU 95A svart för en mjuk kant som inte repar hörlurarna.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
