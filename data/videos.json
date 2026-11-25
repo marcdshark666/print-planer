@@ -3850,5 +3850,29 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "Df_o7YaohYl",
+  "url": "https://www.instagram.com/reel/Df_o7YaohYl/",
+  "creator": "@nexus_print_",
+  "thumb": "images/videos/Df_o7YaohYl.jpg",
+  "titel_sv": "GTA 6-inspirerad 3D-print från Nexus Print",
+  "handlar_om": "Ett klipp från kontot nexus_print_ med hashtaggar om GTA 6 och kreativitet. Beskrivningen innehåller inga detaljer om modell, filament eller inställningar.",
+  "forslag": "Om du vill göra något liknande: printa en GTA-inspirerad logga eller skylt i Elegoo PLA svart med vit PLA som andra färg via AMS (4-färg), lagerhöjd 0,2 mm i ElegooSlicer. Testa silvergrå PLA Silk för metalliska detaljer.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "Df9wfovM4uz",
+  "url": "https://www.instagram.com/reel/Df9wfovM4uz/",
+  "creator": "@roussingirl",
+  "thumb": "images/videos/Df9wfovM4uz.jpg",
+  "titel_sv": "AI-modellerad väska printad i flexibel TPU och handmålad",
+  "handlar_om": "Modellen genererades med Tripo AI, förfinades i Blender, printades i flexibel eSun TPU LW och handmålades. Inlägget är reklam för Tripo (#ad) med rabattkod.",
+  "forslag": "Testa en liten flexibel väska eller pung i TPU 95A svart på CC2 (direkt från extern spole, inte AMS), långsam hastighet ca 30–40 mm/s, ingen/låg retraction. Måla detaljer efteråt med akrylfärg.",
+  "tag": "teknik",
+  "reklam": true,
+  "anteckning": "Messenger: 3d print"
  }
 ]
