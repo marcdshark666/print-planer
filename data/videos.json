@@ -3874,5 +3874,17 @@
   "tag": "teknik",
   "reklam": true,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgNsxB2xY4-",
+  "url": "https://www.instagram.com/reel/DgNsxB2xY4-/",
+  "creator": "Sandro Aleksidze 🇬🇪🇩🇪",
+  "thumb": "images/videos/DgNsxB2xY4-.jpg",
+  "titel_sv": "Nintendo DS Lite i krom-exoskelett (CHROMOSIS)",
+  "handlar_om": "Bakom kulisserna-reel som visar hur en Nintendo DS Lite förvandlas till ett \"infekterat\" konstobjekt inneslutet i ett kromat exoskelett. Delarna är printade på en Bambu Lab H2S i vit PETG och modellerade i Blender.",
+  "forslag": "Prova ett mindre konstprojekt: modellera ett organiskt skal runt en gammal pryl och printa det i PLA Silk silvergrå för krom-känsla direkt ur printern (ingen lackering). Alternativt vit Elegoo PLA som grund för kromsprej. Använd träd-stöd i ElegooSlicer för de organiska formerna.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
