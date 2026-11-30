@@ -3886,5 +3886,41 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgLCVMmyHXX",
+  "url": "https://www.instagram.com/reel/DgLCVMmyHXX/",
+  "creator": "@katelynn_yunxiu",
+  "thumb": "images/videos/DgLCVMmyHXX.jpg",
+  "titel_sv": "Dalmatinermönstrat mobilskal i TPU och matt PLA",
+  "handlar_om": "katelynn_yunxiu har designat ett mobilskal med dalmatinermönster i flera material, printat på en Snapmaker U1. Hon skriver att TPU och matt PLA är den bästa kombinationen för mobilskal. Hon frågar följarna vad hon ska designa härnäst.",
+  "forslag": "Testa ett tvåmaterialsskal på Centauri Carbon 2 Combo: TPU 95A svart som mjuk ram och Elegoo PLA vit med svarta PLA-fläckar som hård baksida. Börja med en liten provbit i ElegooSlicer för att se hur väl TPU och PLA fäster mot varandra innan du printar ett helt skal.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "Df4pWJcMIUy",
+  "url": "https://www.instagram.com/reel/Df4pWJcMIUy/",
+  "creator": "@danova.art",
+  "thumb": "images/videos/Df4pWJcMIUy.jpg",
+  "titel_sv": "Mixed media-konst med bubbelbokstäver och resin",
+  "handlar_om": "Danova (danova.art) visar ett konstverk och uppmanar tittaren att sluta scrolla och bli förälskad i konst. Hashtaggarna anger mixed media, bubbelbokstäver, resin och graffitikonst. Beskrivningen nämner inte 3D-print.",
+  "forslag": "Printa egna bubbelbokstäver som väggdekor: PLA Silk silvergrå för blank yta, eller Elegoo PLA vit med svart kontur via färgbyte i ElegooSlicer. Testa ett kort ord i liten skala först för att se hur de rundade ovansidorna blir.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgCiEjVh4ro",
+  "url": "https://www.instagram.com/reel/DgCiEjVh4ro/",
+  "creator": "@voxel.panda",
+  "thumb": "images/videos/DgCiEjVh4ro.jpg",
+  "titel_sv": "VoxelPanda: \"bro got a new skin\"",
+  "handlar_om": "Klipp från VoxelPanda (voxel.panda) med texten \"bro got a new skin\". Beskrivningen säger inget mer om vad som visas eller hur det är gjort.",
+  "forslag": "Titta på klippet för att se vad det nya \"skinnet\" är. Vill du göra en egen färgvariant av en figur: använd 4-färgsläget med Elegoo PLA svart/vit och PLA Silk silvergrå som accent, och jämför mot en enfärgad print.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
