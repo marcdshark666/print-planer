@@ -3946,5 +3946,17 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DglLO48t3Tj",
+  "url": "https://www.instagram.com/reel/DglLO48t3Tj/",
+  "creator": "@3d_maisternya",
+  "thumb": "images/videos/DglLO48t3Tj.jpg",
+  "titel_sv": "Dracarys – målad drakfigur med guldpatina",
+  "handlar_om": "En ukrainsk 3D-printverkstad (3d_maisternya) visar en 3D-printad figur med temat Dracarys och frågar om de ska visa målningsprocessen. Hashtaggarna nämner patina i guldton och 3D-printade figurer.",
+  "forslag": "Printa i Elegoo PLA svart (eller silkesgrå PLA Silk för metallkänsla) och efterbehandla med guldpatina/drybrush. Testa lagerhöjd 0.12 mm och stödstrukturer på vingar för ren detalj.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
