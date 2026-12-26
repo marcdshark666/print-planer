@@ -4006,5 +4006,29 @@
   "tag": "koncept",
   "reklam": false,
   "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DhUG7Z1xpsG",
+  "url": "https://www.instagram.com/reel/DhUG7Z1xpsG/",
+  "creator": "@yunmengoo",
+  "thumb": "images/videos/DhUG7Z1xpsG.jpg",
+  "titel_sv": "Anatomisk miniatyrmus i fullfärgsutskrift",
+  "handlar_om": "En miniatyrskulptur av en mus som visar insidan, inspirerad av medicinsk anatomi. Enligt beskrivningen är den framtagen med 3D-utskrift i fullfärg. Kontot nämner DreamformStudio.",
+  "forslag": "Testa en anatomisk modell i flerfärg på Centauri Carbon 2 Combo med Elegoo PLA svart och vit, PLA Basic svart och PLA Silk silvergrå i ElegooSlicer. Fyra spolar ger inte samma färgskala som fullfärgsutskrift, så välj en modell med tydliga färgfält och en stadig fot.",
+  "tag": "koncept",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
+ },
+ {
+  "id": "DgX7K2iRlrw",
+  "url": "https://www.instagram.com/reel/DgX7K2iRlrw/",
+  "creator": "@iixvyn",
+  "thumb": "images/videos/DgX7K2iRlrw.jpg",
+  "titel_sv": "Ett år efter konstskolan: egen studio och art toys",
+  "handlar_om": "Skaparen berättar att hen ett år efter examen har en egen konststudio i NYC och har startat ett märke för art toys. Hen lovade sig själv att posta tre gånger i veckan och har blivit inbjuden att ställa ut på en stor konvention för designerleksaker.",
+  "forslag": "Mest inspiration om att bygga ett eget märke. Vill du prova en egen samlarfigur: skriv ut en prototyp i Elegoo PLA vit med detaljer i PLA svart, med stadig fot eller brim.",
+  "tag": "affär",
+  "reklam": false,
+  "anteckning": "Messenger: 3d print"
  }
 ]
